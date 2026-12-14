@@ -20,3 +20,7 @@ serve: website
 
 .PHONY: build
 build: website
+
+
+.PHONY: db
+db: ; @cat -- README.md
